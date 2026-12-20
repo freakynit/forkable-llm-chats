@@ -1,0 +1,12 @@
+{
+  "port": 3001,
+  "mcp": {
+    "startupTimeoutMs": 15000,
+    "toolTimeoutMs": 60000,
+    "idleCloseMs": 300000
+  },
+  "chat": {
+    "maxToolLoops": 8,
+    "maxStreamRetries": 3
+  }
+}
